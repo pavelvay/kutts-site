@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Документы — КУТТС</title>
+<meta name="description" content="Сведения об образовательной организации КУТТС: Документы">
+<meta name="theme-color" content="#1976d2">
+<link rel="icon" href="../assets/kutts/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../css/style.css?v=8">
+</head>
+<body class="page-college">
+
+<svg width="0" height="0" class="svg-sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.6 6"/><path d="M20 5v6h-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3.5h7l5 5v12H6z"/><path d="M13 3.5v5h5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v10"/><path d="m8 10.5 4 4 4-4"/><path d="M5 19.5h14"/></symbol>
+  </defs>
+</svg>
+
+<!-- ВЕРХНЯЯ ПОЛОСА -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar__left">
+      <a class="topbar__phone" href="tel:+73439396122">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        +7 (3439) 396-122
+      </a>
+      <a class="topbar__mail" href="mailto:kuttc@mail.ru">
+        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+        kuttc@mail.ru
+      </a>
+    </div>
+    <div class="topbar__right">
+      <a href="index.html" aria-label="Сведения об образовательной организации">
+        <span>Сведения об образовательной организации</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+      </a>
+      <button class="topbar__eye" type="button" aria-label="Версия для слабовидящих">
+        <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ШАПКА -->
+
+<header class="header" id="header">
+  <div class="wrap">
+    <div class="header__top">
+      <a class="brand" href="../index.html" aria-label="КУТТС — на главную">
+        <span class="brand__mark" aria-hidden="true"><img src="../assets/kutts/logo_refined.svg" alt=""></span>
+        <span class="brand__title">Каменск-Уральский техникум торговли и сервиса</span>
+      </a>
+
+      <div class="header__actions">
+        <form class="header-search" id="header-search" role="search" aria-label="Поиск по сайту">
+          <div class="header-search__field">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input class="header-search__input" id="search-input" type="search" placeholder="Поиск по сайту" autocomplete="off" aria-label="Поисковый запрос">
+            <button class="header-search__submit" type="submit">Найти</button>
+          </div>
+        </form>
+        <button class="icon-btn js-search" type="button" aria-label="Поиск по сайту" aria-expanded="false" aria-controls="header-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <button class="icon-btn burger js-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <div class="nav__links">
+        <a class="nav__link" href="https://kutts.ru/abiturientam/">Абитуриентам</a>
+        <a class="nav__link" href="https://kutts.ru/studentam/">Студентам</a>
+        <a class="nav__link" href="https://kutts.ru/prepodavatelyam/">Преподавателям</a>
+        <a class="nav__link" href="https://kutts.ru/roditelyam/">Родителям</a>
+        <a class="nav__link" href="../schedule.html">Расписание</a>
+        <a class="nav__link" href="../index.html#news">Новости</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/contacts/">Контакты</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/gosuslugi/">Госуслуги</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры</a>
+      </div>
+      <button class="nav__burger js-all-menu" type="button" aria-label="Все разделы" aria-expanded="false" aria-controls="all-menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <p class="header-search__status" id="search-status" aria-live="polite"></p>
+
+  <div class="all-menu" id="all-menu">
+    <div class="wrap">
+      <nav class="all-menu__list" aria-label="Разделы сайта">
+        <a href="index.html">Сведения об образовательной организации
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </a>
+        <a href="https://kutts.ru/nezavisimaya-otsenka-kachestva-obrazovaniya/">НОКО</a>
+        <a href="https://kutts.ru/professionalitet/">Профессионалитет 2024</a>
+        <a href="https://kutts.ru/sportivnyj-klub/">Спортивный клуб</a>
+        <a href="https://kutts.ru/obrashheniya-grazhdan/">Обращения граждан</a>
+        <a href="https://kutts.ru/protiv-korruptsii/">Противодействие коррупции</a>
+        <a href="https://kutts.ru/upk/">УПК</a>
+        <a href="https://bus.gov.ru/info-card/417718" target="_blank" rel="noopener">bus.gov.ru</a>
+        <a class="all-menu__dup" href="https://kutts.ru/contacts/">Контакты</a>
+        <a class="all-menu__dup" href="https://kutts.ru/gosuslugi/">Госуслуги</a>
+        <a class="all-menu__dup" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры</a>
+        <a href="https://kutts.ru/federalnyj-proekt-sodejstvie-zanyatosti/">Федеральный проект «Содействие занятости»</a>
+        <a href="https://kutts.ru/bazovaya-professionalnaya-obrazovatelnaya-organizatsiya/">БПОО</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap college-wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span aria-hidden="true">/</span><a href="index.html">Сведения об образовательной организации</a><span aria-hidden="true">/</span><span aria-current="page">Документы</span></nav>
+    <div class="college-layout">
+      <nav class="college-nav" aria-label="Сведения об организации"><ul><li><a href="basic-information.html">Основные сведения</a></li>
+<li><a href="structure-and-management.html">Структура и органы управления</a></li>
+<li><a href="documents.html" class="is-active" aria-current="page">Документы</a></li>
+<li><a href="education.html">Образование</a></li>
+<li><a href="educational-standards.html">Образовательные стандарты и требования</a></li>
+<li><a href="management.html">Руководство</a></li>
+<li><a href="pedagogicheskij-sostav.html">Педагогический состав</a></li>
+<li><a href="process-equipment.html">Материально-техническое обеспечение</a></li>
+<li><a href="scholarships.html">Стипендии и меры поддержки</a></li>
+<li><a href="paid-services.html">Платные образовательные услуги</a></li>
+<li><a href="financial-activity.html">Финансово-хозяйственная деятельность</a></li>
+<li><a href="vacancy.html">Вакантные места для приёма (перевода)</a></li>
+<li><a href="mezhdunarodnoe-sotrudnichestvo.html">Международное сотрудничество</a></li>
+<li><a href="organizatsiya-pitaniya-v-obrazovatelnoj-organizatsii.html">Организация питания</a></li></ul></nav>
+      <article class="article college-article">
+        <h1>Документы</h1>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Ustav.pdf" target="_blank" rel="noopener">Устав образовательной организации</a> <a href="https://kutts.ru/wp-content/uploads/2026/07/1741-PRIKAZ-837-D-ot-23.07.2026-O-vnesenii-izmenenij-v-ustavy-GAPOU-SO.pdf" target="_blank" rel="noopener">№ 1741 ПРИКАЗ 837-Д от 23.07.2026 О внесении изменений в уставы ГАПОУ СО</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Ustav_izmen-2018.pdf" target="_blank" rel="noopener">Изменения в Устав образовательной организации от 29.08.2018 года</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Ustav_izmen-2019.pdf" target="_blank" rel="noopener">Изменения в Устав образовательной организации от 21.11.2019 года</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/11/O-vnesenii-izmenenij-v-ustavy-gosudarstvennyh-avtonomnyh-professionalnyh-obrazovatelnyh-uchrezhdenij-SO.pdf" target="_blank" rel="noopener">О внесении изменений в уставы государственных автономных профессиональных образовательных учреждений СО</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/12/PRIKAZ-O-vnesenii-izmenenij-v-ustavy-gos.-avtonomnyh-obrazov.-uchrezhdenij-SO.pdf" target="_blank" rel="noopener">ПРИКАЗ О внесении изменений в уставы гос. автономных образов. учреждений СО</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Pravila-vnutrennego-rasporyadka-obuchayushhihsya-1.pdf" target="_blank" rel="noopener">Правила внутреннего распорядка обучающихся</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Pravila-trudovogo-rasporyadka.pdf" target="_blank" rel="noopener">Правила внутреннего трудового распорядка работников</a></li><li><a href="https://kutts.ru/wp-content/uploads/2024/03/Izmeneniya-v-Pravila-vnutrennego-trudovogo-rasporyadka-rabotnikov-GAPOU-SO-KUTTS.pdf" target="_blank" rel="noopener">Изменения в Правила внутреннего трудового распорядка работников ГАПОУ СО «КУТТС»</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/02/1-PRAVILA-PRIEMA-22-1.pdf" target="_blank" rel="noopener">Отчеты о результатах самообследования</a></li><li><a href="https://kutts.ru/wp-content/uploads/2026/11/Otchet-o-samoobsledovanii-za-2025-god-na-17.04.2026-na-sajte.pdf" target="_blank" rel="noopener">ОТЧЕТ ЗА 2025 ГОД</a></li><li><a href="https://kutts.ru/wp-content/uploads/2026/11/Prilozhenie-1_Analiz-rezultatov-oprosa-pedagogov-k-otchetu-o-samoobsledovanii-2025.pdf" target="_blank" rel="noopener">Приложение 1 к отчету о результатах самообследования ГАПОУ СО «КУТТС» за 2025 год (АНАЛИЗ РЕЗУЛЬТАТОВ ОПРОСА ПЕДАГОГИЧЕСКИХ РАБОТНИКОВ)</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/11/Prilozhenie-2_Analiz-rezultatov-oprosa-obuchayushhihsya-obshhij-k-otchetu-o-samoobsledovanii-2025.pdf" target="_blank" rel="noopener">Приложение 2 к отчету о результатах самообследования ГАПОУ СО «КУТТС» за 2025 год (АНАЛИЗ РЕЗУЛЬТАТОВ ОПРОСА ОБУЧАЮЩИХСЯ)</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/11/Prilozhenie-3_Analiz-rezultatov-oprosa-obuchayushhihsya-po-obrazovatelnym-programmam-k-otchetu-o-samoobsledovanii.pdf" target="_blank" rel="noopener">Приложение 3 к отчету о результатах самообследования ГАПОУ СО «КУТТС» за 2025 год (АНАЛИЗ РЕЗУЛЬТАТОВ ОПРОСА ОБУЧАЮЩИХСЯ ПО ОБРАЗОВАТЕЛЬНЫМ ПРОГРАММАМ)</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/11/Prilozhenie-4_Analiz-rezultatov-oprosa-rabotodatelej.....k-otchetu-o-samoobsledovanii-2025.pdf" target="_blank" rel="noopener">Приложение 4 к отчету о результатах самообследования ГАПОУ СО «КУТТС» за 2025 год (АНАЛИЗ РЕЗУЛЬТАТОВ ОПРОСА РАБОТОДАТЕЛЕЙ И ОБУЧАЮЩИХСЯ)</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/04/2025-OTCHET-o-rezultatah-samoobsledovaniya-za-2024-god_ETSP.pdf" target="_blank" rel="noopener">за 2024 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/04/Otchet-po-samoobsledovaniyu-2024.pdf" target="_blank" rel="noopener">за 2023 год</a></li><li><a href="https://kutts.ru/wp-content/uploads/2025/03/prilozhenie-samoobsledovanie-2024-4.pdf" target="_blank" rel="noopener">приложение к отчету за 2023 год — результаты анкетирования студентов, педагогических работников и работодателей</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2023/04/Otchet-o-samoobsledovanii-2022.pdf" target="_blank" rel="noopener">за 2022 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/04/KUTTS-samoobsledovanie-2021.pdf" target="_blank" rel="noopener">за 2021 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Samoobsledovanie-2021.pdf" target="_blank" rel="noopener">за 2020 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet-po-samoobsledovaniyu-2020-1.pdf" target="_blank" rel="noopener">за 2019 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet_2019.pdf" target="_blank" rel="noopener">за 2018 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet_2018.pdf" target="_blank" rel="noopener">за 2017 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet_2017.pdf" target="_blank" rel="noopener">за 2016 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet_2016.pdf" target="_blank" rel="noopener">за 2015 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet_2015.pdf" target="_blank" rel="noopener">за 2014 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Otchet_2014.pdf" target="_blank" rel="noopener">за 2013 год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/04/Prikaz-145-od-Analiz-prohozheniya-otopitelnyh-periodov.pdf" target="_blank" rel="noopener">Приказ№145-од Анализ прохожения отопительных периодов</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/04/Prikaz-O-utverzhdenii-Plana-podgotovki-k-otopitelnomu-periodu-2026-2027gg..pdf" target="_blank" rel="noopener">Приказ О утверждении Плана подготовки к отопительному периоду 2026-2027гг.</a></li>
+<li><a href="https://yadi.sk/d/mb_PuKQA3TkyHh" target="_blank" rel="noopener">Предписания органов, осуществляющих государственный контроль (надзор) в сфере образования, отчеты об исполнении таких предписаний</a>Действующих предписаний нет</li>
+</ul>
+<p>Локальные нормативные акты по основным вопросам организации и осуществления образовательной деятельности:</p>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/03/PRAVILA-PRIEMA-2026-1.pdf" target="_blank" rel="noopener">Правила приема на обучение по образовательным программам СПО на 2026-2027 учебный год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/02/0-PRAVILA-2026-PP.pdf" target="_blank" rel="noopener">Правила приема на программы профессиональной подготовки 2026-2027 учебный год</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/02/Polozhenie-o-rezhime-zanyatij.pdf" target="_blank" rel="noopener">Режим занятий обучающихся</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Polozhenie-o-formah-periodichnosti-i-poryadke-tekushhego-kontrolya-uspevaemosti-i-promezhutochnoj-attestatsii-obuchayushhihsya.pdf" target="_blank" rel="noopener">Положение о формах, периодичности и порядке текущего контроля успеваемости и промежуточной аттестации обучающихся</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/03/Poryadok-i-osnovaniya-perevoda-otchisleniya-i-vosstanovleniya-obuchayushhihsya-GAPOU-SO-KUTTS.pdf" target="_blank" rel="noopener">Порядок и основания перевода, отчисления и восстановления обучающихся ГАПОУ СО «КУТТС»</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/02/Polozhenie-nesovershennoletnie-podpisanoe.pdf" target="_blank" rel="noopener">Порядок и основания возникновения, изменения и прекращения образовательных отношений между ГАПОУ СО «КУТТС» и обучающимися и (или) родителями (законными представителями) несовершеннолетних обучающихся</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/inye-lokalnye-normativnye-akty/" target="_blank" rel="noopener">Иные локальные нормативные акты</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/04/PRIKAZ-Ob-utverzhdenii-Instruktsii-ob-organizatsii-raboty-s-obrashheniyami-grazhdan-Rossijskoj-Federatsii-inostrannyh-grazhdan-lits-bez-grazhdanstva-obedinenij-grazhdan-v-tom-chisle-yuridicheskih-lits.pdf" target="_blank" rel="noopener">Приказ об утверждении Инструкции об организации работы с обращениями граждан Российской Федерации, иностранных граждан, лиц без гражданства, объединений граждан, в том числе юридических лиц</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/07/2026.07.30-Prikaz-ob-utverzhdenii-perechnya-TRU-u-SMSP-333-od.pdf" target="_blank" rel="noopener">2026.07.30 Приказ об утверждении перечня ТРУ у СМСП № 333-од</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/07/2026.06.30-Prikaz-ob-utverzhdenii-perechnya-TRU-u-SMSP-311-od.pdf" target="_blank" rel="noopener">2026.06.30 Приказ об утверждении перечня ТРУ у СМСП № 311-од</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/03/2026.03.20-Prikaz-ob-utverzhdenii-perechnya-TRU-u-SMSP-113-od.pdf" target="_blank" rel="noopener">2026.03.20 Приказ об утверждении перечня ТРУ у СМСП № 113-од</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/01/2026.01.12-Prikaz-ob-utverzhdenii-perechnya-TRU-u-SMSP-1-od.pdf" target="_blank" rel="noopener">Приказ об утверждении перечня ТРУ у СМСП № 1-од</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/12/Prikaz-ob-utverzhdenii-Perechnya-TRU-u-SMSP.pdf" target="_blank" rel="noopener">Приказ об утверждении Перечня ТРУ у СМСП</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/02/1-PRAVILA-PRIEMA-22-1.pdf" target="_blank" rel="noopener">План финансово-хозяйственной деятельности образовательной организации, утвержденный в установленном законодательством Российской Федерации порядке</a></li>
+</ul>
+<ul>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/02/Akt_gotovnosti_19-20.pdf" target="_blank" rel="noopener">Акт готовности к новому 2019-2020 учебному году</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/08/Akt-gotovnosti-k-NUG-2020_2021.pdf" target="_blank" rel="noopener">Акт готовности к новому 2020-2021 учебному году</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/08/akt-gotovnosti-k-2021-2021-uch.g..pdf" target="_blank" rel="noopener">Акт готовности к новому 2021-2022 учебному году</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/08/Skan-akta-gotovnosti-2022-2023.pdf" target="_blank" rel="noopener">Акт готовности к новому 2022-2023 учебному году</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2023/07/Itog1.pdf" target="_blank" rel="noopener">Акт готовности к новому 2023-2024 учебному году</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/08/Akt-got-24-25.pdf" target="_blank" rel="noopener">Акт готовности к новому 2024-2025 учебному году</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/08/Akt-gotovnosti-25-26-1.pdf" target="_blank" rel="noopener">Акт готовности к новому 2025-2026 учебному году</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/08/Akt-gotovnosti.pdf" target="_blank" rel="noopener">Акт готовности к новому 2026-2027 учебному году</a></li>
+<li><a href="https://kutts.ru/protivodejstvie-korruptsii/" target="_blank" rel="noopener">Противодействие коррупции</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2019/04/kolllektivnyj-dogovor.pdf" target="_blank" rel="noopener">Коллективный договор</a> <a href="https://kutts.ru/wp-content/uploads/2019/12/dop.soglashenie-k-kollektivnomu-dogovoru.pdf" target="_blank" rel="noopener">Дополнительное соглашение к Коллективному договору на 2017-2019 гг.</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/02/Pologenie_o_post_na_vnutr_uchet-2018.pdf" target="_blank" rel="noopener">Положение о порядке постановки на внутренний профилактический учет обучающихся в ГАПОУ СО «КУТТС»</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/09/programma-razvitiya-na-2018-2024-gg.-KUTTS.pdf" target="_blank" rel="noopener">Программа развития ГАПОУ СО «КУТТС» на 2018-2024 г.г.</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/06/Programma-razvitiya-KUTTS_na-2025-27-do-2030.pdf" target="_blank" rel="noopener">Программа развития КУТТС на 2025-2027 до 2030</a> <a href="https://kutts.ru/wp-content/uploads/2021/01/Prilozhenie-7-Izmeneniya-v-Programmu-razvitiya-KUTTS-do-2024-ot-22.05.2020.pdf" target="_blank" rel="noopener">Изменения в Программу развития КУТТС до 2024 от 22.05.2020 г.г.</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/11/Annotatsiya-k-Programme-professionalnogo-vospitaniya-GAPOU-SO-KUTTS.doc" target="_blank" rel="noopener">АННОТАЦИЯ к программе профессионального воспитания ГАПОУ СО «Каменск-Уральский техникум торговли и сервиса»</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/11/Programma-professionalnogo-vospitaniya-GAPOU-SO-KUTTS.pdf" target="_blank" rel="noopener">ПРОГРАММА профессионального воспитания обучающихся ГАПОУ СО «Каменск-Уральский техникум торговли и сервиса» на 2020-2024 годы</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/03/Rabochaya-programma-vospitaniya-2025-2026.pdf" target="_blank" rel="noopener">Рабочая программа воспитания 2025-2026</a></li>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/07/Poryadok-provedeniya-gosudarstvennoj-itogovoj-attestatsii-vypusknikov.pdf" target="_blank" rel="noopener">Порядок проведения государственной итоговой аттестации выпускников</a></li>
+</ul>
+<h3>Информация по коронавирусной инфекции</h3>
+<ul>
+<li><a href="https://edu.gov.ru/distance" target="_blank" rel="noopener">Рекомендации Минпросвещения России по организации обучения на дому с использованием дистанционных технологий</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/03/Instruktsiya-koronovirus.pdf" target="_blank" rel="noopener">Инструкция ГАПОУ СО «КУТТС» по профилактике коронавирусной инфекции</a></li>
+<li>Письма Министерства образования и молодежной политики Свердловской области</li>
+</ul>
+<p><a href="http://kutts.ru/wp-content/uploads/2020/03/Pismo_MO-2923_korvir.pdf" target="_blank" rel="noopener">«Об усилении санитарно-эпидемиологических мероприятий в образовательных организациях» от 16.03.2020 года № 02-01-82/2923</a></p>
+<ul>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/03/Pismo_MO-2938_korvir.pdf" target="_blank" rel="noopener">«О санитарно-эпидемиологических мероприятиях» от 16.03.2020 года № 02-01-82/2938</a></li>
+</ul>
+<ul>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/03/prikaz-53-ot-20.03.2020.pdf" target="_blank" rel="noopener">Приказ «О мероприятиях по переходу государственных профессиональных образовательных организаций Свердловской области на особый режим функционирования» от 20.03.2020 года № 53-И</a></li>
+</ul>
+<ul>
+<li>Указы Губернатора Свердловской области</li>
+</ul>
+<p><a href="http://www.pravo.gov66.ru/media/pravo/156-%D0%A3%D0%93_0kGprmY.pdf" target="_blank" rel="noopener">«О внесении изменений в Указ Губернатора Свердловской области от 18.03.2020 № 100-УГ «О введении на территории Свердловской области режима повышенной готовности и принятии дополнительных мер по защите населения от новой коронавирусной инфекции(2019-nCoV)» от 02.04.2020 года № 156-УГ</a></p>
+<ul>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/03/100-UG_korvir.pdf" target="_blank" rel="noopener">«О введении на территории Свердл. обл. режима повышенной готовности и принятии дополнительных мер по защите населения от новой коронавирусной инфекции (2019-nCoV)» от 18.03.2020 года № 100-УГ</a></li>
+</ul>
+<ul>
+<li>Указы Президента Российской Федерации</li>
+</ul>
+<p><a href="http://www.krasnoufimsk.ru/files/03.04.2020/0001202004020025.pdf" target="_blank" rel="noopener">«О мерах по обеспечению санитарно-эпидемиологического благополучия населения на территории Российской Федерации в связи с распространением новой коронавирусной инфекции</a><a href="http://www.krasnoufimsk.ru/files/03.04.2020/0001202004020025.pdf" target="_blank" rel="noopener">(COVID-19)» от 02.04.2020 года № 239</a></p>
+<ul>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/03/Pismo_rospotrebnadzora_korvir.pdf" target="_blank" rel="noopener">Письмо Роспотребнадзора «Об усилении санитарно-эпидемиологических мероприятий в образовательных организациях» от 13.03.2020 года № 02/4/4б-2020-23</a></li>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/03/Dezinf_mobustroistv_korvir.pdf" target="_blank" rel="noopener">Информация Федеральной службы по надзору в сфере защиты прав потребителей и благополучия человека от 13 марта 2020 года «О дезинфекции мобильных устройств»</a></li>
+</ul>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__social">
+      <h2 class="footer__social-title">Мы в соцсетях</h2>
+      <div class="socials">
+        <a class="social social--vk" href="https://vk.com/club216971787" target="_blank" rel="noopener" aria-label="КУТТС во ВКонтакте">
+          <span class="social__mono" aria-hidden="true"><img src="../assets/kutts/social-vk-mono.png" alt=""></span>
+          <span>ВКонтакте</span>
+        </a>
+        <a class="social social--max" href="https://max.ru/id6665005602_gos" target="_blank" rel="noopener" aria-label="КУТТС в MAX">
+          <span class="social__mono" aria-hidden="true"><img src="../assets/kutts/social-max-mono.png" alt=""></span>
+          <span>MAX</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="https://kutts.ru/" aria-label="КУТТС — на главную">
+          <span class="brand__mark" aria-hidden="true"><img src="../assets/kutts/logo_refined.svg" alt=""></span>
+          <span class="brand__text">
+            <span class="brand__kicker">ГАПОУ СО</span>
+            <span class="brand__name">КУТТС</span>
+          </span>
+        </a>
+        <p class="footer__about">Каменск-Уральский техникум торговли и сервиса. Готовим профессионалов для торговли, общественного питания и сервиса.</p>
+        <div class="footer__contacts">
+          <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> 623426, г. Каменск-Уральский, ул. Октябрьская, 99</span>
+          <a href="tel:+73439396122"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (3439) 396-122</a>
+          <a href="mailto:kuttc@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> kuttc@mail.ru</a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Расписание и контакты">
+        <h3>Расписание и контакты</h3>
+        <ul>
+          <li><a href="../schedule.html">Расписание занятий</a></li>
+          <li><a href="https://kutts.ru/contacts/">Контакты</a></li>
+          <li><a href="../message.html">Написать нам</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Студентам и абитуриентам">
+        <h3>Студентам и абитуриентам</h3>
+        <ul>
+          <li><a href="https://kutts.ru/studentam/">Студентам</a></li>
+          <li><a href="https://kutts.ru/abiturientam/">Абитуриентам</a></li>
+          <li><a href="https://kutts.ru/roditelyam/">Родителям</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Преподавателям">
+        <h3>Преподавателям</h3>
+        <ul>
+          <li><a href="https://kutts.ru/prepodavatelyam/">Преподавателям</a></li>
+          <li><a href="vacancy.html">Вакансии</a></li>
+          <li><a href="index.html">Сведения об организации</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Каменск-Уральский техникум торговли и сервиса</p>
+      <ul>
+        <li><a href="#">Политика конфиденциальности</a></li>
+        <li><a href="https://kutts.ru/site-map/">Карта сайта</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__mark" aria-hidden="true">КУТТС</div>
+</footer>
+
+<div class="overlay overlay--drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Меню сайта">
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <span class="drawer__title">Меню</span>
+      <button class="icon-btn js-close" type="button" aria-label="Закрыть меню">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <a class="drawer__link" href="https://kutts.ru/abiturientam/">Абитуриентам <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/studentam/">Студентам <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/prepodavatelyam/">Преподавателям <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/roditelyam/">Родителям <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../schedule.html">Расписание <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../index.html#news">Новости <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/contacts/">Контакты <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/gosuslugi/">Госуслуги <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <div class="drawer__all">
+      <p class="drawer__subtitle">Разделы сайта</p>
+      <a href="index.html">Сведения об образовательной организации</a>
+      <a href="https://kutts.ru/nezavisimaya-otsenka-kachestva-obrazovaniya/">НОКО</a>
+      <a href="https://kutts.ru/professionalitet/">Профессионалитет 2024</a>
+      <a href="https://kutts.ru/sportivnyj-klub/">Спортивный клуб</a>
+      <a href="https://kutts.ru/obrashheniya-grazhdan/">Обращения граждан</a>
+      <a href="https://kutts.ru/protiv-korruptsii/">Противодействие коррупции</a>
+      <a href="https://kutts.ru/upk/">УПК</a>
+      <a href="https://bus.gov.ru/info-card/417718" target="_blank" rel="noopener">bus.gov.ru</a>
+      <a href="https://kutts.ru/federalnyj-proekt-sodejstvie-zanyatosti/">Федеральный проект «Содействие занятости»</a>
+      <a href="https://kutts.ru/bazovaya-professionalnaya-obrazovatelnaya-organizatsiya/">БПОО</a>
+    </div>
+    <div class="drawer__meta">
+      <a href="tel:+73439396122"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (3439) 396-122</a>
+      <a href="mailto:kuttc@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> kuttc@mail.ru</a>
+      <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> ул. Октябрьская, 99</span>
+    </div>
+  </div>
+</div>
+
+<script src="../js/main.js" defer></script>
+<script src="../js/top-button.js" defer></script>
+</body>
+</html>

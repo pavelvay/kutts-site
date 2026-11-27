@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вход для преподавателей — КУТТС</title>
+<meta name="description" content="Вход в кабинет преподавателя Каменск-Уральского техникума торговли и сервиса.">
+<meta name="theme-color" content="#1976d2">
+<link rel="icon" href="assets/kutts/favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body class="auth-body">
+
+<div class="auth-shell">
+  <aside class="auth-aside">
+    <a class="auth-brand" href="index.html">
+      <img src="assets/kutts/logo_refined.svg" alt="">
+      <span>Каменск-Уральский техникум торговли и сервиса</span>
+    </a>
+    <div>
+      <h1>Кабинет пользователя</h1>
+    </div>
+    <div class="auth-aside__foot">ГАПОУ СО «КУТТС»</div>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="auth-back" href="index.html">
+        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+        На сайт техникума
+      </a>
+
+      <h2>Вход для пользователя</h2>
+
+
+
+      <form class="auth-form js-auth-form" novalidate data-redirect="dashboard.html">
+        <div class="field">
+          <label for="login-email">E-mail</label>
+          <input class="input" id="login-email" name="email" type="email" required autocomplete="username" placeholder="name@kutts.ru">
+        </div>
+
+        <div class="field">
+          <label for="login-password">Пароль</label>
+          <div class="input-wrap input-wrap--toggle">
+            <input class="input" id="login-password" name="password" type="password" required autocomplete="current-password" placeholder="••••••••">
+            <button class="toggle js-password-toggle" type="button" aria-label="Показать пароль">Показать</button>
+          </div>
+        </div>
+
+        <div class="auth-row">
+          <label class="checkbox">
+            <input type="checkbox" name="remember">
+            <span>Запомнить меня</span>
+          </label>
+          <a class="link-muted" href="#">Забыли пароль?</a>
+        </div>
+
+        <button class="btn btn--primary btn--full" type="submit">Войти</button>
+      </form>
+
+      <p class="auth-alt">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+    </div>
+  </main>
+</div>
+
+<script src="js/main.js" defer></script>
+<script src="js/top-button.js" defer></script>
+</body>
+</html>

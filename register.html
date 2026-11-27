@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регистрация преподавателя — КУТТС</title>
+<meta name="description" content="Регистрация кабинета преподавателя Каменск-Уральского техникума торговли и сервиса для публикации новостей.">
+<meta name="theme-color" content="#1976d2">
+<link rel="icon" href="assets/kutts/favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body class="auth-body">
+
+<div class="auth-shell">
+  <aside class="auth-aside">
+    <a class="auth-brand" href="index.html">
+      <img src="assets/kutts/logo_refined.svg" alt="">
+      <span>Каменск-Уральский техникум торговли и сервиса</span>
+    </a>
+    <div>
+      <h1>Регистрация пользователя</h1>
+        </div>
+    <div class="auth-aside__foot">ГАПОУ СО «КУТТС»</div>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="auth-back" href="login.html">
+        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+        Уже есть аккаунт
+      </a>
+
+      <h2>Регистрация пользователя</h2>
+      <p class="auth-card__sub">Для преподавателей и мастеров техникума.</p>
+
+
+
+      <form class="auth-form js-auth-form" data-redirect="dashboard.html">
+        <div class="field">
+          <label for="reg-name">Фамилия</label>
+          <input class="input" id="reg-name" name="name" required autocomplete="name" placeholder="Введите Фамилию">
+        </div>
+                <div class="field">
+          <label for="reg-name">Имя</label>
+          <input class="input" id="reg-name" name="name" required autocomplete="name" placeholder="Введите Имя">
+        </div>
+                <div class="field">
+          <label for="reg-name">Отчество</label>
+          <input class="input" id="reg-name" name="name" required autocomplete="name" placeholder="Ввведите Отчество">
+        </div>
+
+        <div class="field">
+          <label for="reg-role">Должность</label>
+          <select class="input" id="reg-role" name="role">
+            <option>Преподаватель</option>
+            <option>Мастер производственного обучения</option>
+            <option>Заведующий отделением</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="reg-email">Рабочий e-mail</label>
+          <input class="input" id="reg-email" name="email" type="email" required autocomplete="email" placeholder="name@kutts.ru">
+        </div>
+
+        <div class="field">
+          <label for="reg-password">Пароль</label>
+          <div class="input-wrap input-wrap--toggle">
+            <input class="input" id="reg-password" name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="Минимум 8 символов">
+            <button class="toggle js-password-toggle" type="button" aria-label="Показать пароль">Показать</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="reg-password2">Повторите пароль</label>
+          <input class="input" id="reg-password2" name="password2" type="password" required minlength="8" autocomplete="new-password" placeholder="Ещё раз">
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" name="consent" required>
+          <span>Согласен с правилами работы в системе и обработкой персональных данных.</span>
+        </label>
+
+        <button class="btn btn--primary btn--full" type="submit">Создать аккаунт</button>
+      </form>
+
+      <p class="auth-alt">Уже зарегистрированы? <a href="login.html">Войти в кабинет преподавателя</a></p>
+    </div>
+  </main>
+</div>
+
+<script src="js/main.js" defer></script>
+<script src="js/top-button.js" defer></script>
+</body>
+</html>

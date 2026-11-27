@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Админ-панель — КУТТС</title>
+<meta name="description" content="Админ-панель КУТТС: новости, расписание, страницы сайта и обращения.">
+<meta name="theme-color" content="#1976d2">
+<link rel="icon" href="assets/kutts/favicon.ico" sizes="any">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body class="admin-body">
+
+<svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="a-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+    <symbol id="a-news" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M7 9h10M7 12.5h10M7 16h6"/></symbol>
+    <symbol id="a-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+    <symbol id="a-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></symbol>
+    <symbol id="a-avatar" viewBox="0 0 24 24"><circle cx="12" cy="8.4" r="3.9"/><path d="M4.7 20.2c0-3.9 3.3-6.4 7.3-6.4s7.3 2.5 7.3 6.4Z"/></symbol>
+    <symbol id="a-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c0-4.1 3.4-6.5 7.5-6.5s7.5 2.4 7.5 6.5"/></symbol>
+    <symbol id="a-logout" viewBox="0 0 24 24"><path d="M9 4.5H6A2.5 2.5 0 0 0 3.5 7v10A2.5 2.5 0 0 0 6 19.5h3"/><path d="M15 8l4 4-4 4"/><path d="M19 12H9"/></symbol>
+    <symbol id="a-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="a-edit" viewBox="0 0 24 24"><path d="M4 20h4l10.5-10.5a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="a-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4.5h6V7"/><path d="M6.5 7l1 13h9l1-13"/><path d="M10 11v5M14 11v5"/></symbol>
+    <symbol id="a-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="a-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="a-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="a-upload" viewBox="0 0 24 24"><path d="M12 17V4"/><path d="m7.5 8.5 4.5-4.5 4.5 4.5"/><path d="M5 19.5h14"/></symbol>
+    <symbol id="a-page" viewBox="0 0 24 24"><path d="M6 3.5h7l5 5v12H6z"/><path d="M13 3.5v5h5"/></symbol>
+    <symbol id="a-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+    <symbol id="a-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m18 13-6 6-6-6"/></symbol>
+    <symbol id="a-open" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  </defs>
+</svg>
+
+<div class="admin-shell">
+  <aside class="admin-side">
+    <div class="admin-brand">
+      <img src="assets/kutts/logo_refined.svg" alt="">
+      <div>
+        <span>ГАПОУ СО</span>
+        <b>КУТТС · Админ-панель</b>
+      </div>
+    </div>
+
+    <nav class="admin-nav" aria-label="Разделы личного кабинета">
+      <button class="is-active" type="button" data-tab="overview">
+        <svg class="icon" aria-hidden="true"><use href="#a-grid"/></svg>
+        Обзор
+      </button>
+      <button type="button" data-tab="news">
+        <svg class="icon" aria-hidden="true"><use href="#a-news"/></svg>
+        Новости
+      </button>
+      <button type="button" data-tab="schedule">
+        <svg class="icon" aria-hidden="true"><use href="#a-calendar"/></svg>
+        Расписание
+      </button>
+      <button type="button" data-tab="pages">
+        <svg class="icon" aria-hidden="true"><use href="#a-page"/></svg>
+        Страницы
+      </button>
+      <button type="button" data-tab="messages">
+        <svg class="icon" aria-hidden="true"><use href="#a-chat"/></svg>
+        Сообщения
+        <span class="badge" id="messages-badge">0</span>
+      </button>
+      <button type="button" data-tab="profile">
+        <svg class="icon" aria-hidden="true"><use href="#a-user"/></svg>
+        Профиль
+      </button>
+    </nav>
+
+    <div class="admin-side__foot">
+      <div class="admin-user">
+        <span class="admin-avatar" aria-hidden="true"><svg class="icon"><use href="#a-avatar"/></svg></span>
+        <div>
+          <b>Администратор</b>
+          <span>admin@kutts.ru</span>
+        </div>
+      </div>
+      <a class="admin-logout" href="admin-login.html">
+        <svg class="icon" aria-hidden="true"><use href="#a-logout"/></svg>
+        <span>Выйти</span>
+      </a>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <div>
+        <h1 id="page-title">Обзор</h1>
+        <p id="page-sub">Сводка по сайту и быстрые действия</p>
+      </div>
+    </div>
+
+    <section class="admin-tab is-active" data-panel="overview">
+
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2>Последние новости</h2>
+            <p>Изменения сразу появляются на главной странице</p>
+          </div>
+          <button class="btn btn--sm btn--outline" type="button" data-tab-jump="news">Все новости</button>
+        </div>
+        <div class="table-wrap">
+          <table class="table table--compact">
+            <thead><tr><th>Заголовок</th><th>Категория</th><th>Дата</th><th>Статус</th></tr></thead>
+            <tbody id="overview-news"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2>Быстрые действия</h2>
+            <p>Что можно сделать прямо сейчас</p>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn--sm btn--outline" type="button" data-tab-jump="schedule">Загрузить расписание</button>
+          <a class="btn btn--sm btn--outline" href="message.html" target="_blank" rel="noopener">Открыть форму сообщения</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="admin-tab" data-panel="news">
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2>Новости на главной</h2>
+            <p>Публикации, которые видят посетители сайта</p>
+          </div>
+          <button class="btn btn--primary btn--sm" type="button" data-add-news>
+            <svg class="icon" aria-hidden="true"><use href="#a-plus"/></svg>
+            Добавить новость
+          </button>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead><tr><th>Заголовок</th><th>Категория</th><th>Дата</th><th></th></tr></thead>
+            <tbody id="news-table"></tbody>
+          </table>
+        </div>
+        <p class="panel__note"></p>
+      </div>
+    </section>
+
+    <section class="admin-tab" data-panel="schedule">
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2>Расписание</h2>
+            <p>Пять разделов — как на странице расписания сайта</p>
+          </div>
+          <a class="btn btn--sm btn--outline" href="schedule.html" target="_blank" rel="noopener">Открыть страницу</a>
+        </div>
+
+        <div class="seg" role="tablist" aria-label="Разделы расписания">
+          <button class="seg__btn is-active" type="button" role="tab" aria-selected="true" data-sched="bells">Звонки</button>
+          <button class="seg__btn" type="button" role="tab" aria-selected="false" data-sched="k2">Кошевого, 21</button>
+          <button class="seg__btn" type="button" role="tab" aria-selected="false" data-sched="k1">Октябрьская, 99</button>
+          <button class="seg__btn" type="button" role="tab" aria-selected="false" data-sched="pp">Профобучение</button>
+          <button class="seg__btn" type="button" role="tab" aria-selected="false" data-sched="archive">Архив</button>
+        </div>
+
+        <div id="sched-editor"></div>
+
+        <p class="panel__note"><a class="link-muted" href="schedule.html" target="_blank" rel="noopener">«Расписание»</a>.</p>
+      </div>
+    </section>
+
+    <section class="admin-tab" data-panel="pages">
+      <div id="pages-editor"></div>
+    </section>
+
+    <section class="admin-tab" data-panel="messages">
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2>Сообщения</h2>
+            <p>Обращения с формы «Написать нам»</p>
+          </div>
+          <span class="badge" id="messages-summary">0 новых</span>
+        </div>
+        <div class="messages-list" id="messages-list"></div>
+        <p class="panel__note">Чтобы проверить, отправьте сообщение через <a class="link-muted" href="message.html" target="_blank" rel="noopener">форму обратной связи</a> — оно появится здесь.</p>
+      </div>
+    </section>
+
+    <section class="admin-tab" data-panel="profile">
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2>Профиль</h2>
+            <p>Данные администратора и настройкиl</p>
+          </div>
+        </div>
+        <div class="profile-grid">
+          <form class="form-grid" id="profile-form">
+            <div class="row2">
+              <div class="field">
+                <label for="p-name">Имя</label>
+                <input class="input" id="p-name" name="name" value="Администратор">
+              </div>
+              <div class="field">
+                <label for="p-role">Должность</label>
+                <input class="input" id="p-role" name="role" value="">
+              </div>
+            </div>
+            <div class="field">
+              <label for="p-email">E-mail</label>
+              <input class="input" id="p-email" name="email" type="email" value="admin@kutts.ru">
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--primary btn--sm" type="submit">Сохранить</button>
+            </div>
+          </form>
+
+          <div class="form-grid">
+            <div class="profile-card">
+              <span class="admin-avatar" aria-hidden="true"><svg class="icon"><use href="#a-avatar"/></svg></span>
+              <div>
+                <b>Администратор</b>
+                <span>Полный доступ · admin@kutts.ru</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="news-modal" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+  <div class="modal">
+    <div class="modal__head">
+      <div>
+        <h2 id="news-modal-title">Новая новость</h2>
+        <p>Появится на главной странице техникума</p>
+      </div>
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">
+        <svg class="icon" aria-hidden="true"><use href="#a-close"/></svg>
+      </button>
+    </div>
+
+    <form class="form-grid" id="news-form">
+      <input type="hidden" name="id">
+      <div class="field">
+        <label for="n-title">Заголовок</label>
+        <input class="input" id="n-title" name="title" required maxlength="90" placeholder="Например: День открытых дверей">
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="n-category">Категория</label>
+          <select class="input" id="n-category" name="category">
+            <option value="students">Студентам</option>
+            <option value="wins">Достижения</option>
+            <option value="events" selected>События</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="n-date">Дата</label>
+          <input class="input" id="n-date" name="date" type="date" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="n-text">Короткий текст</label>
+        <textarea class="input" id="n-text" name="text" required maxlength="240" placeholder="Одно-два предложения для карточки"></textarea>
+      </div>
+      <div class="field">
+        <label for="n-image">Ссылка на фото</label>
+        <input class="input" id="n-image" name="image" type="url" placeholder="https://… (необязательно)">
+      </div>
+      <div class="form-actions">
+        <button class="btn btn--primary" type="submit">Опубликовать</button>
+        <button class="btn btn--sm btn--outline" type="button" data-close-modal>Отмена</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/schedule-data.js" defer></script>
+<script src="js/pages-data.js" defer></script>
+<script src="js/pages-admin.js" defer></script>
+<script src="js/admin.js" defer></script>
+<script src="js/top-button.js" defer></script>
+</body>
+</html>
