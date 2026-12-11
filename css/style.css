@@ -2134,3 +2134,5 @@ body[data-tab="pages"] .admin-top .admin-chip{display:none}
 @media (max-width:640px){
   .social__mono{width:48px;height:48px}
 }
+
+.college-layout--single{grid-template-columns:minmax(0,1fr)}
