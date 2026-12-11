@@ -2202,3 +2202,16 @@ body[data-tab="pages"] .admin-top .admin-chip{display:none}
   .bib-carousel__nav--prev{left:0}
   .bib-carousel__nav--next{right:0}
 }
+
+/* библиотека: ссылки-подборки, документы, галерея заявки */
+.bib-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0}
+.bib-links a{font-weight:600}
+.bib-docs{margin:12px 0}
+.bib-docs li{margin-bottom:6px}
+.bib-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}
+.bib-gallery a{display:block;line-height:0}
+.bib-gallery img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+.college-article code{
+  padding:2px 6px;border-radius:6px;background:var(--blue-50);
+  border:1px solid rgba(25,118,210,.2);font-size:13px;color:var(--blue-700);
+}
