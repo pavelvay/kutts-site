@@ -1952,6 +1952,7 @@ body[data-tab="pages"] .admin-top .admin-chip{display:none}
 }
 .college-card{
   display:flex;flex-direction:column;gap:6px;height:100%;
+  min-height:92px;justify-content:center;
   padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:#fff;
   color:var(--ink);
 }
