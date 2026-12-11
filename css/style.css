@@ -2137,3 +2137,8 @@ body[data-tab="pages"] .admin-top .admin-chip{display:none}
 }
 
 .college-layout--single{grid-template-columns:minmax(0,1fr)}
+
+.article-img{display:block;max-width:100%;height:auto;border-radius:10px;margin:16px 0}
+@media (max-width:760px){
+  .article-img{border-radius:8px}
+}
