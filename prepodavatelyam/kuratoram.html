@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Воспитание — КУТТС</title>
+<meta name="description" content="Воспитание — Преподавателям">
+<meta name="theme-color" content="#1976d2">
+<link rel="icon" href="../assets/kutts/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../css/style.css?v=10">
+</head>
+<body class="page-college">
+
+<svg width="0" height="0" class="svg-sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.6 6"/><path d="M20 5v6h-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3.5h7l5 5v12H6z"/><path d="M13 3.5v5h5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v10"/><path d="m8 10.5 4 4 4-4"/><path d="M5 19.5h14"/></symbol>
+  </defs>
+</svg>
+
+<!-- ВЕРХНЯЯ ПОЛОСА -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar__left">
+      <a class="topbar__phone" href="tel:+73439396122">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        +7 (3439) 396-122
+      </a>
+      <a class="topbar__mail" href="mailto:kuttc@mail.ru">
+        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+        kuttc@mail.ru
+      </a>
+    </div>
+    <div class="topbar__right">
+      <a href="../college/index.html" aria-label="Сведения об образовательной организации">
+        <span>Сведения об образовательной организации</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+      </a>
+      <button class="topbar__eye" type="button" aria-label="Версия для слабовидящих">
+        <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ШАПКА -->
+
+<header class="header" id="header">
+  <div class="wrap">
+    <div class="header__top">
+      <a class="brand" href="../index.html" aria-label="КУТТС — на главную">
+        <span class="brand__mark" aria-hidden="true"><img src="../assets/kutts/logo_refined.svg" alt=""></span>
+        <span class="brand__title">Каменск-Уральский техникум торговли и сервиса</span>
+      </a>
+
+      <div class="header__actions">
+        <form class="header-search" id="header-search" role="search" aria-label="Поиск по сайту">
+          <div class="header-search__field">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input class="header-search__input" id="search-input" type="search" placeholder="Поиск по сайту" autocomplete="off" aria-label="Поисковый запрос">
+            <button class="header-search__submit" type="submit">Найти</button>
+          </div>
+        </form>
+        <button class="icon-btn js-search" type="button" aria-label="Поиск по сайту" aria-expanded="false" aria-controls="header-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <button class="icon-btn burger js-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <div class="nav__links">
+        <a class="nav__link" href="../abiturientam.html">Абитуриентам</a>
+        <a class="nav__link" href="../studentam.html">Студентам</a>
+        <a class="nav__link is-active" href="../prepodavatelyam.html">Преподавателям</a>
+        <a class="nav__link" href="../roditelyam.html">Родителям</a>
+        <a class="nav__link" href="../schedule.html">Расписание</a>
+        <a class="nav__link" href="../index.html#news">Новости</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/contacts/">Контакты</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/gosuslugi/">Госуслуги</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры</a>
+      </div>
+      <button class="nav__burger js-all-menu" type="button" aria-label="Все разделы" aria-expanded="false" aria-controls="all-menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <p class="header-search__status" id="search-status" aria-live="polite"></p>
+
+  <div class="all-menu" id="all-menu">
+    <div class="wrap">
+      <nav class="all-menu__list" aria-label="Разделы сайта">
+        <a href="../college/index.html">Сведения об образовательной организации
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </a>
+        <a href="https://kutts.ru/nezavisimaya-otsenka-kachestva-obrazovaniya/">НОКО</a>
+        <a href="https://kutts.ru/professionalitet/">Профессионалитет 2024</a>
+        <a href="https://kutts.ru/sportivnyj-klub/">Спортивный клуб</a>
+        <a href="https://kutts.ru/obrashheniya-grazhdan/">Обращения граждан</a>
+        <a href="https://kutts.ru/protiv-korruptsii/">Противодействие коррупции</a>
+        <a href="https://kutts.ru/upk/">УПК</a>
+        <a href="https://bus.gov.ru/info-card/417718" target="_blank" rel="noopener">bus.gov.ru</a>
+        <a class="all-menu__dup" href="https://kutts.ru/contacts/">Контакты</a>
+        <a class="all-menu__dup" href="https://kutts.ru/gosuslugi/">Госуслуги</a>
+        <a class="all-menu__dup" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры</a>
+        <a href="https://kutts.ru/federalnyj-proekt-sodejstvie-zanyatosti/">Федеральный проект «Содействие занятости»</a>
+        <a href="https://kutts.ru/bazovaya-professionalnaya-obrazovatelnaya-organizatsiya/">БПОО</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap college-wrap">
+    <div class="college-layout">
+      <nav class="college-nav" aria-label="Разделы раздела"><ul><li><a href="metodicheskii-servis.html">Методическая служба</a></li><li><a href="metodicheskie-dokumenty.html">Методические документы</a></li><li><a href="kuratoram.html" class="is-active" aria-current="page">Воспитание</a></li><li><a href="1272-2.html">Аттестация педагогических работников</a></li><li><a href="tsiklovye-metodicheskie-komissii.html">Цикловые методические комиссии</a></li><li><a href="biblioteka.html">Библиотека</a></li><li><a href="sovetnik-direktor-po-vospitaniyu-i-vzaimodejstviyu-s-detskimi-obshhestvennymi-obedineniyami.html">Советник директор по воспитанию и взаимодействию с детскими общественными объединениями</a></li></ul></nav>
+      <article class="article college-article">
+        <h1>Воспитание</h1>
+<h3>Разговоры о важном</h3>
+<h3>[](https://razgovor.edsoo.ru/)</h3>
+<p>Методические материалы, рекомендованные Министерством образования и молодежной политики Свердловской области</p>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/12/Kalendarnyj-plan-vospitatelnoj-raboty-2025-2026-1.pdf" target="_blank" rel="noopener">Календарный план на 2025-2026 учебный год</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2026/05/Navigator-profilaktiki-deviantnogo-povedeniya-1.pdf" target="_blank" rel="noopener">Навигатор профилактики девиантного поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://disk.yandex.ru/d/HrRXBG0MfY2T-A" target="_blank" rel="noopener">Методические материалы по профилактике идеологии терроризма, вовлечению обучающихся в противоправную деятельность террористического и экстремистского характера</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/12/Metodicheskie-rekomendatsii-po-profilaktike-suitsidalnogo-povedeniya-nesovershennoletnih.pdf" target="_blank" rel="noopener">Методические рекомендации по профилактике суицидального поведения несовершеннолетних</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/12/Metodicheskie-rekomendatsii-napravlennye-na-formirovanie-pozitivnogo-myshleniya.pdf" target="_blank" rel="noopener">Методические рекомендации, направленные на формирование позитивного мышления</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/12/Profilaktika-bullinga.pdf" target="_blank" rel="noopener">Профилактика буллинга</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/02/Prezentatsiya-Profilaktika-vovlecheniya-nesovershennoletnih-v-protivopravnye-deyaniya.pdf" target="_blank" rel="noopener">Презентация Профилактика вовлечения несовершеннолетних в противоправные деяния</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/02/Tipovoj-stsenarij-Deti-i-opasnost-onlajn-ekstremizm-i-terrorizm.pdf" target="_blank" rel="noopener">Типовой сценарий Дети и опасность онлайн-экстремизм и терроризм</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/02/Tipovoj-stsenarij-Profilaktika-vovlecheniya-nesovershennoletnih-v-protivopravnye-deyaniya.pdf" target="_blank" rel="noopener">Типовой сценарий Профилактика вовлечения несовершеннолетних в противоправные деяния</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2025/02/Prezentatsiya-Deti-i-opasnost-onlajn-ekstremizm-i-terrorizm.pdf" target="_blank" rel="noopener">Презентация Дети и опасность онлайн экстремизм и терроризм</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/09/Pamyatka-o-merah-dlya-lits-s-OVZ-po-pravilam-povedeniya-v-situatsii-opoveshheniya-ob-opasnosti.pdf" target="_blank" rel="noopener">Памятка о мерах для лиц с ОВЗ по правилам поведения в ситуации оповещения об опасности</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/09/Primernyj-kalendarnyj-plan-vospitatelnoj-raboty-na-2024-2025-uchebnyj-god-1.pdf" target="_blank" rel="noopener">Методические рекомендации, направленные на формирование позитивного мышления</a></li>
+</ul>
+<ul>
+<li><a href="https://disk.yandex.ru/d/vAk-naT-MhcW2g" target="_blank" rel="noopener">«Действия при обнаружении беспилотного воздушного судна»;</a></li><li><a href="https://disk.yandex.ru/d/vAk-naT-MhcW2g" target="_blank" rel="noopener">«Вовлечение населения в обнаружение деятельности диверсионно-разведывательных формирований»</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/04/Materialy-po-informatsionnoj-gigiene.pdf" target="_blank" rel="noopener">Материалы по информационной гигиене</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/04/Metodicheskie-rekomendatsii-po-profilaktike-rasprostraneniya-ideologii-terrorizma-i-ekstremizma.pdf" target="_blank" rel="noopener">Методические рекомендации по профилактике распространения идеологии терроризма и экстремизма</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/04/Otvetstvennost.-Prestupnaya-sushhnost-terrorizma.pdf" target="_blank" rel="noopener">Ответственность. Преступная сущность терроризма</a></li>
+</ul>
+<ul>
+<li><a href="https://mgppu.ru/about/publications/deviant_behaviour" target="_blank" rel="noopener">Навигатор профилактики девиантного поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/01/Sbornik-po-protivodejstviyu-ideologii-terrorizma-i-profilaktike-ekstremizma-v-molodezhnoj-srede.pdf" target="_blank" rel="noopener">Сборник по противодействию идеологии терроризма и профилактике экстремизма в молодежной среде</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/01/Metodicheskie-rekomendatsii-po-bezopasnomu-povedeniyu-na-dorogah.pdf" target="_blank" rel="noopener">Методические рекомендации по безопасному поведению на дорогах</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2024/01/Videoroliki-po-profilaktike-VICH-infektsii.odt" target="_blank" rel="noopener">Видеоролики по профилактике ВИЧ-инфекции</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2023/04/Rukovodstvo-po-profilaktike-bullinga.pdf" target="_blank" rel="noopener">Руководство по профилактике буллинга</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2023/06/Pamyatki-dlya-pedagogov-po-profilaktike-upotrebleniya-tabaka-i-nikotinosoderzhashhei-sya-produktsii-sredi-obuchayushhihsya.pdf" target="_blank" rel="noopener">Памятки для педагогов по профилактике употребления табака и никотиносодержащейся продукции среди обучающихся</a></li>
+</ul>
+<ul>
+<li><a href="https://clck.ru/dmjtZ" target="_blank" rel="noopener">Навигатор профилактики</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/pravilnoe-pitanie/" target="_blank" rel="noopener">Профилактика заболеваний и поддержка ЗОЖ</a></li>
+</ul>
+<ul>
+<li><a href="https://fcprc.ru/materials-category/?param=/informatsionno-metodicheskie-materialy-dlya-roditelej" target="_blank" rel="noopener">Центр защиты прав и интересов детей</a></li>
+</ul>
+<ul>
+<li><a href="https://livehiv.ru/o-proekte/o-tsentre.html" target="_blank" rel="noopener">Единый информационный портал профилактики и борьбы со СПИД</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/o-sostoyanii-prestupnosti-sredi-nesovershennoletnih/" target="_blank" rel="noopener">О состоянии преступности среди несовершеннолетних</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/analiz-avarijnosti/" target="_blank" rel="noopener">Анализ аварийности</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/03/Pamyatka-po-bezopasnomu-povedeniyu-v-seti-Internet.doc" target="_blank" rel="noopener">Памятка по безопасному поведению в сети Интернет</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/02/Pamyatka-dlya-pedagogov-Navigator-profilaktiki.pdf" target="_blank" rel="noopener">Памятка для педагогов Навигатор профилактики</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/02/Pamyatka-dlya-pedagogov-Rannee-problemnoe-povedenie.pdf" target="_blank" rel="noopener">Памятка для педагогов Раннее проблемное поведение</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/02/Pamyatka-dlya-pedagogov-Sotsialno-psihologicheskaya-navigatsiya.pdf" target="_blank" rel="noopener">Памятка для педагогов Социально-психологическая навигация</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2022/02/Metodicheskie-rekomendatsii-pedagogam-i-roditelyam-po-profilaktike-sotsialnyh-riskov.pdf" target="_blank" rel="noopener">Методические рекомендации педагогам по профилактике социальных рисков</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/09/Pamyatka-pedagogam-po-profilaktike-COVID-19.rtf" target="_blank" rel="noopener">Памятка педагогам по профилактике COVID-19</a></li>
+</ul>
+<ul>
+<li><a href="https://greenwire-russia.greenpeace.org/stranica/detyam-o-prirodnykh-pozharakh" target="_blank" rel="noopener">Профилактика пожаров</a></li>
+</ul>
+<ul>
+<li><a href="http://kutts.ru/wp-content/uploads/2020/04/4425-prilozhenie.pdf" target="_blank" rel="noopener">Профилактика девиантного поведения</a></li>
+</ul>
+<ul>
+<li><a href="http://bdd-eor.edu.ru/news-item/76" target="_blank" rel="noopener">Безопасность дорожного движения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Profilaktika-detskogo-dorozhno-transportnogo-travmatizma.doc" target="_blank" rel="noopener">Профилактика детского дорожно-транспортного травматизма</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Profilaktika-pozharov.docx" target="_blank" rel="noopener">Профилактика пожаров</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/CHto-takoe-TikTok.pdf" target="_blank" rel="noopener">Что такое ТikTok</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/CHto-takoe-fejk.pdf" target="_blank" rel="noopener">Что такое фейк</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Addiktivnoe-povedenie.pdf" target="_blank" rel="noopener">Аддиктивное поведение</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Profilaktika-samovolnyh-uhodov-nesovershennoletnih.pptx" target="_blank" rel="noopener">Профилактика самовольных уходов несовершеннолетних</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Algoritm-dlya-pedagogov-po-vyyavleniyu-destuktivnogo-povedeniya-nesovershennoletnih.pdf" target="_blank" rel="noopener">Алгоритм для педагогов по выявлению дестуктивного поведения несовершеннолетних</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Instruktsiya-dlya-pedagogov-po-profilaktike-deviantnogo-povedeniya.pdf" target="_blank" rel="noopener">Инструкция для педагогов по профилактике девиантного поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Profilaktika-deviantnogo-povedeniya.pdf" target="_blank" rel="noopener">Профилактика девиантного поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Algoritm-rannego-vyyavleniya-semejnogo-blagopoluchiya.pdf" target="_blank" rel="noopener">Алгоритм раннего выявления семейного благополучия</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Profilaktika-ekstremizma-i-protivodejstvie-ideologii-terrorizma.docx" target="_blank" rel="noopener">Профилактика экстремизма и противодействие идеологии терроризма</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomendatsii-dlya-pedagogov-po-protivodejstviyu-terroristicheskoj-ideologii-sredi-inostrannyh-studentov.pdf" target="_blank" rel="noopener">Методические рекомендации для педагогов по противодействию террористической идеологии среди иностранных студентов</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Otsenka-urovnya-politicheski-protestnyh-i-ekstremistskih-nastroenij-v-molodezhnoj-srede-SO.pdf" target="_blank" rel="noopener">Оценка уровня политически протестных и экстремистских настроений в молодежной среде СО</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Pamyatka-po-oznakomleniyu-s-faktorami-riska-suitsidalnogo-povedeniya.pdf" target="_blank" rel="noopener">Памятка по ознакомлению с факторами риска суицидального поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Algoritm-po-vyyavleniyu-i-uchetu-nesovershennoletnih-upotreblyayushhih-PAV.pdf" target="_blank" rel="noopener">Алгоритм по выявлению и учету несовершеннолетних, употребляющих ПАВ</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomedatsii-po-resheniyu-voprosov-vyyavleniya-i-ucheta-nesovershennoletnih-upotreblyayushhih-narkoticheskie-sredstva.pdf" target="_blank" rel="noopener">Методические рекомендации по решению вопросов выявления и учета несовершеннолетних, употребляющих наркотические средства</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomendatsii-po-preduprezhdeniyu-vovlecheniya-nesovershennoletnih-v-uchastie-v-nesanktsionktsionirovannyh-massovyh-protestah.pdf" target="_blank" rel="noopener">Методические рекомендации по предупреждению вовлечения несовершеннолетних в участие в несанкционкционированных массовых протестах</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomendatsii-po-organizatsii-profilakticheskoj-raboty-s-nesovershennoletnimi-upotreblyayushhimi-PAV-ih-semyami.pdf" target="_blank" rel="noopener">Методические рекомендации по организации профилактической работы с несовершеннолетними, употребляющими ПАВ, их семьями</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomendatsii-po-profilaktike-negativnyh-yavlenij-v-molodezhnoj-srede.pdf" target="_blank" rel="noopener">Методические рекомендации по профилактике негативных явлений в молодежной среде</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomendatsii-po-profilaktike-samovolnyh-uhodov.pdf" target="_blank" rel="noopener">Методические рекомендации по профилактике самовольных уходов</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskie-rekomendatsii-po-sovershenstvovaniyu-individualnoj-profilakticheskoj-raboty-po-profilaktike-deviantnogo-povedeniya.pdf" target="_blank" rel="noopener">Методические рекомендации по совершенствованию индивидуальной профилактической работы по профилактике девиантного поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/Metodicheskoe-posobie-po-vyyavleniyu-riska-v-sotsialnyh-media.pdf" target="_blank" rel="noopener">Методическое пособие по выявлению риска в социальных медиа</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/MR-na-osnove-luchshih-praktik-po-profilaktike-suitsidalnogo-povedeniya.pdf" target="_blank" rel="noopener">МР на основе лучших практик по профилактике суицидального поведения</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/MR-po-profilaktike-suitsida.pdf" target="_blank" rel="noopener">МР по профилактике суицида</a></li>
+</ul>
+<ul>
+<li><a href="https://kutts.ru/wp-content/uploads/2021/06/MR-po-profilaktike-suitsidalnogo-povedeniya-obuchayushhihsya.pdf" target="_blank" rel="noopener">МР по профилактике суицидального поведения обучающихся</a></li>
+</ul>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/05/Kalendarnyj-plan-vospitatelnoj-raboty-na-2024-2025-uchebnyj-god.docx" target="_blank" rel="noopener">Календарный план воспитательной работы на 2024-2025 учебный год</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/05/Plan-raboty-soveta-profilaktiki-na-2024-2025-uchebnyj-god.docx" target="_blank" rel="noopener">План работы совета профилактики на 2024-2025 учебный год</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/05/Programma-profilaktiki-PAV-i-propagandy-ZOZH.docx" target="_blank" rel="noopener">Программа профилактики ПАВ и пропаганды ЗОЖ</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/05/Programma-po-profilaktike-upotrebleniya-tabaka.doc" target="_blank" rel="noopener">Программа по профилактике употребления табака</a></p>
+<p>Карточки по Кибербезопасности</p>
+<p>- - - - - - - - - - - - - - - - - - -</p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-po-profilaktike-upotrebleniya-tabaka.pdf" target="_blank" rel="noopener">Программа по профилактике употребления табака</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/programma-profilaktiki-VICH-KUTTS.pdf" target="_blank" rel="noopener">Программа профилактики ВИЧ КУТТС</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-po-profilaktike-dorozhno-transportnogo-travmatizma.pdf" target="_blank" rel="noopener">Программа по профилактике дорожно-транспортного травматизма</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/programma-soprovozhdeniya-invalidov-i-ovz-23-24-god.pdf" target="_blank" rel="noopener">Программа сопровождения инвалидов и ОВЗ 23-24 год</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-profilaktiki-pravonarushenij.pdf" target="_blank" rel="noopener">Программа профилактики правонарушений</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-profilaktiki-suitsida.pdf" target="_blank" rel="noopener">Программа профилактики суицида</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-psihologo-pedagogicheskogo-soprovozhdeniya-obuchayushhihsya-KUTTS.pdf" target="_blank" rel="noopener">Программа психолого-педагогического сопровождения обучающихся КУТТС</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-patrioticheskogo-vospitaniya.pdf" target="_blank" rel="noopener">Программа патриотического воспитания</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/programma-duhovno-nravstvennogo-razvitiya.pdf" target="_blank" rel="noopener">Программа духовно-нравственного развития</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2026/05/Programma-VR-Dvizheniya-Pervyh.pdf" target="_blank" rel="noopener">Программа-ВР-Движения-Первых</a></p>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__social">
+      <h2 class="footer__social-title">Мы в соцсетях</h2>
+      <div class="socials">
+        <a class="social social--vk" href="https://vk.com/club216971787" target="_blank" rel="noopener" aria-label="КУТТС во ВКонтакте">
+          <span class="social__mono" aria-hidden="true"><img src="../assets/kutts/social-vk-mono.png" alt=""></span>
+          <span>ВКонтакте</span>
+        </a>
+        <a class="social social--max" href="https://max.ru/id6665005602_gos" target="_blank" rel="noopener" aria-label="КУТТС в MAX">
+          <span class="social__mono" aria-hidden="true"><img src="../assets/kutts/social-max-mono.png" alt=""></span>
+          <span>MAX</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="https://kutts.ru/" aria-label="КУТТС — на главную">
+          <span class="brand__mark" aria-hidden="true"><img src="../assets/kutts/logo_refined.svg" alt=""></span>
+          <span class="brand__text">
+            <span class="brand__kicker">ГАПОУ СО</span>
+            <span class="brand__name">КУТТС</span>
+          </span>
+        </a>
+        <p class="footer__about">Каменск-Уральский техникум торговли и сервиса. Готовим профессионалов для торговли, общественного питания и сервиса.</p>
+        <div class="footer__contacts">
+          <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> 623426, г. Каменск-Уральский, ул. Октябрьская, 99</span>
+          <a href="tel:+73439396122"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (3439) 396-122</a>
+          <a href="mailto:kuttc@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> kuttc@mail.ru</a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Расписание и контакты">
+        <h3>Расписание и контакты</h3>
+        <ul>
+          <li><a href="../schedule.html">Расписание занятий</a></li>
+          <li><a href="https://kutts.ru/contacts/">Контакты</a></li>
+          <li><a href="../message.html">Написать нам</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Студентам и абитуриентам">
+        <h3>Студентам и абитуриентам</h3>
+        <ul>
+          <li><a href="../studentam.html">Студентам</a></li>
+          <li><a href="../abiturientam.html">Абитуриентам</a></li>
+          <li><a href="../roditelyam.html">Родителям</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Преподавателям">
+        <h3>Преподавателям</h3>
+        <ul>
+          <li><a href="../prepodavatelyam.html">Преподавателям</a></li>
+          <li><a href="../college/vacancy.html">Вакансии</a></li>
+          <li><a href="../college/index.html">Сведения об организации</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Каменск-Уральский техникум торговли и сервиса</p>
+      <ul>
+        <li><a href="#">Политика конфиденциальности</a></li>
+        <li><a href="https://kutts.ru/site-map/">Карта сайта</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__mark" aria-hidden="true">КУТТС</div>
+</footer>
+
+<div class="overlay overlay--drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Меню сайта">
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <span class="drawer__title">Меню</span>
+      <button class="icon-btn js-close" type="button" aria-label="Закрыть меню">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <a class="drawer__link" href="../abiturientam.html">Абитуриентам <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../studentam.html">Студентам <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../prepodavatelyam.html">Преподавателям <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../roditelyam.html">Родителям <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link is-active" href="../schedule.html">Расписание <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../index.html#news">Новости <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/contacts/">Контакты <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/gosuslugi/">Госуслуги <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <div class="drawer__all">
+      <p class="drawer__subtitle">Разделы сайта</p>
+      <a href="../college/index.html">Сведения об образовательной организации</a>
+      <a href="https://kutts.ru/nezavisimaya-otsenka-kachestva-obrazovaniya/">НОКО</a>
+      <a href="https://kutts.ru/professionalitet/">Профессионалитет 2024</a>
+      <a href="https://kutts.ru/sportivnyj-klub/">Спортивный клуб</a>
+      <a href="https://kutts.ru/obrashheniya-grazhdan/">Обращения граждан</a>
+      <a href="https://kutts.ru/protiv-korruptsii/">Противодействие коррупции</a>
+      <a href="https://kutts.ru/upk/">УПК</a>
+      <a href="https://bus.gov.ru/info-card/417718" target="_blank" rel="noopener">bus.gov.ru</a>
+      <a href="https://kutts.ru/federalnyj-proekt-sodejstvie-zanyatosti/">Федеральный проект «Содействие занятости»</a>
+      <a href="https://kutts.ru/bazovaya-professionalnaya-obrazovatelnaya-organizatsiya/">БПОО</a>
+    </div>
+    <div class="drawer__meta">
+      <a href="tel:+73439396122"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (3439) 396-122</a>
+      <a href="mailto:kuttc@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> kuttc@mail.ru</a>
+      <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> ул. Октябрьская, 99</span>
+    </div>
+  </div>
+</div>
+
+<script src="../js/main.js" defer></script>
+<script src="../js/top-button.js" defer></script>
+</body>
+</html>

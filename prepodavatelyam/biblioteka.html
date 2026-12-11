@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Библиотека — КУТТС</title>
+<meta name="description" content="Библиотека — Преподавателям">
+<meta name="theme-color" content="#1976d2">
+<link rel="icon" href="../assets/kutts/favicon.ico" sizes="any">
+<link rel="stylesheet" href="../css/style.css?v=10">
+</head>
+<body class="page-college">
+
+<svg width="0" height="0" class="svg-sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.6 6"/><path d="M20 5v6h-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3.5h7l5 5v12H6z"/><path d="M13 3.5v5h5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v10"/><path d="m8 10.5 4 4 4-4"/><path d="M5 19.5h14"/></symbol>
+  </defs>
+</svg>
+
+<!-- ВЕРХНЯЯ ПОЛОСА -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar__left">
+      <a class="topbar__phone" href="tel:+73439396122">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+        +7 (3439) 396-122
+      </a>
+      <a class="topbar__mail" href="mailto:kuttc@mail.ru">
+        <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+        kuttc@mail.ru
+      </a>
+    </div>
+    <div class="topbar__right">
+      <a href="../college/index.html" aria-label="Сведения об образовательной организации">
+        <span>Сведения об образовательной организации</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+      </a>
+      <button class="topbar__eye" type="button" aria-label="Версия для слабовидящих">
+        <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ШАПКА -->
+
+<header class="header" id="header">
+  <div class="wrap">
+    <div class="header__top">
+      <a class="brand" href="../index.html" aria-label="КУТТС — на главную">
+        <span class="brand__mark" aria-hidden="true"><img src="../assets/kutts/logo_refined.svg" alt=""></span>
+        <span class="brand__title">Каменск-Уральский техникум торговли и сервиса</span>
+      </a>
+
+      <div class="header__actions">
+        <form class="header-search" id="header-search" role="search" aria-label="Поиск по сайту">
+          <div class="header-search__field">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input class="header-search__input" id="search-input" type="search" placeholder="Поиск по сайту" autocomplete="off" aria-label="Поисковый запрос">
+            <button class="header-search__submit" type="submit">Найти</button>
+          </div>
+        </form>
+        <button class="icon-btn js-search" type="button" aria-label="Поиск по сайту" aria-expanded="false" aria-controls="header-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <button class="icon-btn burger js-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <div class="nav__links">
+        <a class="nav__link" href="../abiturientam.html">Абитуриентам</a>
+        <a class="nav__link" href="../studentam.html">Студентам</a>
+        <a class="nav__link is-active" href="../prepodavatelyam.html">Преподавателям</a>
+        <a class="nav__link" href="../roditelyam.html">Родителям</a>
+        <a class="nav__link" href="../schedule.html">Расписание</a>
+        <a class="nav__link" href="../index.html#news">Новости</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/contacts/">Контакты</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/gosuslugi/">Госуслуги</a>
+        <a class="nav__link nav__link--extra" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры</a>
+      </div>
+      <button class="nav__burger js-all-menu" type="button" aria-label="Все разделы" aria-expanded="false" aria-controls="all-menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <p class="header-search__status" id="search-status" aria-live="polite"></p>
+
+  <div class="all-menu" id="all-menu">
+    <div class="wrap">
+      <nav class="all-menu__list" aria-label="Разделы сайта">
+        <a href="../college/index.html">Сведения об образовательной организации
+          <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </a>
+        <a href="https://kutts.ru/nezavisimaya-otsenka-kachestva-obrazovaniya/">НОКО</a>
+        <a href="https://kutts.ru/professionalitet/">Профессионалитет 2024</a>
+        <a href="https://kutts.ru/sportivnyj-klub/">Спортивный клуб</a>
+        <a href="https://kutts.ru/obrashheniya-grazhdan/">Обращения граждан</a>
+        <a href="https://kutts.ru/protiv-korruptsii/">Противодействие коррупции</a>
+        <a href="https://kutts.ru/upk/">УПК</a>
+        <a href="https://bus.gov.ru/info-card/417718" target="_blank" rel="noopener">bus.gov.ru</a>
+        <a class="all-menu__dup" href="https://kutts.ru/contacts/">Контакты</a>
+        <a class="all-menu__dup" href="https://kutts.ru/gosuslugi/">Госуслуги</a>
+        <a class="all-menu__dup" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры</a>
+        <a href="https://kutts.ru/federalnyj-proekt-sodejstvie-zanyatosti/">Федеральный проект «Содействие занятости»</a>
+        <a href="https://kutts.ru/bazovaya-professionalnaya-obrazovatelnaya-organizatsiya/">БПОО</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap college-wrap">
+    <div class="college-layout">
+      <nav class="college-nav" aria-label="Разделы раздела"><ul><li><a href="metodicheskii-servis.html">Методическая служба</a></li><li><a href="metodicheskie-dokumenty.html">Методические документы</a></li><li><a href="kuratoram.html">Воспитание</a></li><li><a href="1272-2.html">Аттестация педагогических работников</a></li><li><a href="tsiklovye-metodicheskie-komissii.html">Цикловые методические комиссии</a></li><li><a href="biblioteka.html" class="is-active" aria-current="page">Библиотека</a></li><li><a href="sovetnik-direktor-po-vospitaniyu-i-vzaimodejstviyu-s-detskimi-obshhestvennymi-obedineniyami.html">Советник директор по воспитанию и взаимодействию с детскими общественными объединениями</a></li></ul></nav>
+      <article class="article college-article">
+        <h1>Библиотека</h1>
+<p><a href="https://kutts.ru/studentam/besplatnye-elektronnye-biblioteki/" target="_blank" rel="noopener">Бесплатные электронные библиотеки</a></p>
+<p><a href="https://vk.com/club200879823" target="_blank" rel="noopener">Библиотечный медиацентр КУТТС</a></p>
+<p><a href="https://госавтоинспекция.рф/about/social/children-safety" target="_blank" rel="noopener">Дорожная безопасность</a></p>
+<p>Под контентной фильтрацией в общеобразовательном учреждении понимается отбор поступающей на компьютеры информации (контента) с целью ограничения доступа учащихся к информации, не совместимой с задачами образования и воспитания. Фильтрация нежелательного контента в ГАПОУ СО «КУТТС» осуществляться с помощью программного фильтра «SkyDNS», который устанавливается на роутер, контролирующий доступ в сети Интернет всех персональных компьютеров и ноутбуков, входящих в локальную сеть учреждения.</p>
+<p>Контент-фильтр для образовательных учреждений содержит категории фильтрации, обеспечивающие выполнение закона Федерального списка экстремистских материалов Министерства юстиции России.</p>
+<p><a href="https://www.skydns.ru/school/?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=school_poisk&amp;network=g&amp;placement=&amp;adposition=1t1&amp;keyword=skydns&amp;gclid=CNS62rbs-McCFQH3cgodv3YAhA" target="_blank" rel="noopener">Схема и принцип работы программного обеспечения «SkyDNS»</a></p>
+<p><a href="https://minjust.gov.ru/ru/extremist-materials/" target="_blank" rel="noopener">Федеральный список экстремистских материалов</a></p>
+<p><a href="http://www.consultant.ru/document/cons_doc_LAW_108808/" target="_blank" rel="noopener">Федеральный закон о защите детей от информации, причиняющей вред их здоровью и развитию</a></p>
+<p>Информация</p>
+<p>О доступе к информационным системам и информационно-телекоммуникационным сетям, в том числе приспособленным для использования инвалидами и лицами с ограниченными возможностями здоровья и об электронных образовательных ресурсах, к которым обеспечивается доступ обучающихся.</p>
+<p>Одним из приоритетных направлений в деятельности ГАПОУ СО «КУТТС» является информатизация образовательного процесса, которая рассматривается как процесс, направленный на повышение эффективности и качества учебных занятий, и администрирования посредством применения ИКТ (информационно-коммуникативных технологий).</p>
+<h2>Электронные библиотечные системы</h2>
+<p>[](https://urait.ru/) Регистрация в ЭБС производится на сайте https://urait.ru пользователи получают логин и пароль у библиотекаря техникума. Зарегистрированные студенты получают следующие возможности:</p>
+<p>1. готовиться к занятиям с любого ПК и мобильного устройства; 2. фиксировать главное с помощью электронных закладок; 3. цитировать материалы в письменных работах; 4. участвовать в акциях издательства для студентов; 5. делиться ссылками на нужные страницы с одногруппниками.</p>
+<p>[](https://znanium.ru/) Электронно-библиотечная система Znanium — это информационно-образовательная среда для колледжей, вузов и библиотек. Эбс содержит учебники и учебные пособия общеобразовательного цикла к реализуемым профессиям и специальностям</p>
+<p>ЭБС Znanium предоставляют онлайн-доступ к большому фонду учебной и научной литературы, а также обладает массивом информации <a href="https://znanium.ru/catalog/free-access" target="_blank" rel="noopener">в открытом доступе</a>.</p>
+<p>Проект развивается с 2011 года. На основе контента ЭБС Znanium строят образовательный процесс ведущие учебные заведения России. В ЭБС сформированы коллекции электронных версий книг, журналов и статей, сгруппированных по тематическим и целевым признакам.</p>
+<p>[](https://academia-moscow.ru/elibrary/) Единый сервис доступа к учебным материалам «Академии», который позволяет работать с цифровыми копиями печатных учебников и мультимедийными учебными изданиями в любое время при наличии подключения к сети Интернет.</p>
+<ul>
+<li>Обеспечение учебными материалами всех студентов техникума</li>
+<li>Удобный выбор изданий по укрупненной группе профессий и специальностей или по номеру ФГОС.</li>
+</ul>
+<p>[](#)</p>
+<h3>О библиотеке ГАПОУ СО “КУТТС”</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/O-biblioteke.png)</p>
+<h3>Заявка в библиотечный медиацентр</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/Zayavka-v-BM.png)</p>
+<h3>19601 «Швея»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-2.png)</p>
+<h3>54.02.01 "Дизайн"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-3.png)</p>
+<h3>43.02.14 «Гостиничное дело»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-4.png)</p>
+<h3>29.01.05 "Закройщик"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-5.png)</p>
+<h3>09.02.07 "Информационные системы и программирование"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-6.png)</p>
+<h3>43.01.09 "Повар-кондитер"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-7.png)</p>
+<h3>40.02.02 "Правоохранительная деятельность"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-8.png)</p>
+<h3>38.02.04 «Коммерция»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-9.png)</p>
+<h3>11695 «Горничная»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-10.png)</p>
+<h3>12080 «Каменщик»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-11.png)</p>
+<h3>13450 «Маляр строительный»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-12.png)</p>
+<h3>08.01.07 "Мастер общестроительных работ"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-13.png)</p>
+<h3>43.02.02 "Парикмахерское искусство"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-14.png)</p>
+<h3>38.02.03 "Операционная деятельность в логистике"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-15.png)</p>
+<h3>23.02.01 "Организация перевозок и управление на транспорте (по видам)"</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-16.png)</p>
+<h3>38.02.01 «Экономика и бухгалтерский учет (по отраслям)»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-17.png)</p>
+<h3>43.02.03 «Стилистика и искусство визажа»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-18.png)</p>
+<h3>46.02.01 «Документационное обеспечение управления и архивоведение»</h3>
+<p>[](https://kutts.ru/wp-content/uploads/2023/10/IBO-19.png)</p>
+<p>[](#)</p>
+<p>Информационно-библиотечное обеспечение по образовательным программам:</p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/03/Informatsionno-bibliotechnoe-obespechenie-OPOP-29.01.33-Master-po-izgotovleniyu-shvejnyh-izdelij.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 29.01.33 «Мастер по изготовлению швейных изделий»</a></p>
+<p><a href="https://kutts.ru/informatsionno-bibliotechnoe-obespechenie-opop-29-01-05-zakrojshhik/" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 29.01.05 «Закройщик»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-19601-SHveya.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 19601 «Швея»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-08.02.01-Stroitelstvo-i-ekspluatatsiya-zdanij-i-sooruzhenij.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 08.02.01 «Строительство и эксплуатация зданий и сооружений»</a> <a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-43.02.02-Parikmaherskoe-iskusstvo.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 43.02.02 «Парикмахерское искусство»</a> <a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-40.02.02-Pravoohranitelnaya-deyatelnost.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 40.02.02 «Правоохранительная деятельность»</a> <a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-43.01.09-Povar-konditer.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП ОПОП 43.01.09 «Повар-кондитер»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-38.02.03-Operatsionnaya-deyatelnost-v-logistike.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 38.02.03 Операционная деятельность в логистике</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-08.01.07-Master-obshhestroitelnyh-rabot.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 08.01.07 Мастер общестроительных работ</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-38.02.04-Kommertsiya.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 38.02.04 «Коммерция»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-11695-Gornichnaya.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 11695 «Горничная»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-43.02.14-Gostinichnoe-delo.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 43.02.14 «Гостиничное дело»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-09.02.07-Informatsionnye-sistemy-i-programmirovanie.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 09.02.07 2Информационные системы и программирование»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-38.02.06-Finansy.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 38.02.06. «Финансы»</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-OPOP-54.02.01-Dizajn-2021.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение ОПОП 54.02.01 Дизайн</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-113450-Malyar-stroitelnyj.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение 13450 «Маляр» (строительный)</a></p>
+<p><a href="https://kutts.ru/wp-content/uploads/2025/01/IBO-12080-Kamenshhik.docx" target="_blank" rel="noopener">Информационно-библиотечное обеспечение 12080 «Каменщик»</a></p>
+<p>Информация о специальных условиях обучения инвалидов и лиц с ограниченными возможностями здоровья (ОВЗ)</p>
+<p>Информация о специальных условиях обучения инвалидов и лиц с ограниченными возможностями здоровьяОтметка о наличииИнформация о библиотеке, приспособленной для использования инвалидами и лицами с ОВЗ.В техникуме имеется информационно-библиотечный центр с читальным залом, оборудованным компьютерами с доступом к сети Интернет. Режим работы ИБЦ обеспечивает доступность всех видов имеющихся информационных ресурсов, в том числе и для инвалидов и лиц с ограниченными возможностями здоровья. Техникум подключен к Электронно- библиотечным ресурсам: <a href="https://urait.ru/" target="_blank" rel="noopener">Электронно-библиотечной системе «Юрайт</a>» <a href="https://znanium.ru/" target="_blank" rel="noopener">Электронная-библиотечная система «Знаниум</a> <a href="https://academia-moscow.ru/elibrary/" target="_blank" rel="noopener">электронная библиотека ИЦ «Академия»</a> Электронно-библиотечные системы приспособлены для использования инвалидами и лицами с ОВЗ (присутствует версия для слабовидящих). На базе ЭБС ведутся рекомендательные списки литературы для студентов. Доступ к ЭБС через логин и пароль имеют все студенты техникума, в том числе инвалиды и лица с ограниченными возможностями здоровья. Специальные приспособления для инвалидов и лиц с ОВЗ в информационно-библиотечном центре имеются в достаточном количестве. Информация о средствах обучения и воспитания, приспособленных для использования инвалидами и лицами с ОВЗДля обеспечения учебно-воспитательного процесса инвалидов, используются аудитории, оснащенные мультимедийными комплексами, средствами усиления звука, учебно-наглядными пособиями. Большая часть наглядно-дидактических материалов переводится в электронную форму и используется на занятиях посредством информационно-телекоммуникационных сетей.Информация о доступе к информационным системам и информационно-телекоммуникационным сетям, приспособленным для использования инвалидами и лицами с ОВЗДоступ к информационным системам и информационно-телекоммуникационным сетям предоставляется всем студентам, в том числе инвалидам и лицам с ограниченными возможностями здоровья.</p>
+<p>Информационная база техникума оснащена: электронной почтой, выходом в Интернет, действует сайт техникума.</p>
+<p>Доступ к сети Интернет в техникуме предоставляется провайдерами: ООО «Ростелеком», «КаменскТелеком». Максимальная скорость 100 Мбит/сек без ограничения времени и потребленного трафика. Доступ к информационно-телекоммуникационным ресурсам осуществляется посредством локальной сети.</p>
+<p>Для обеспечения безопасных условий доступа в сеть интернет в техникуме действует система контент-фильтрации DNS. Доступ к запрещенным в образовательном процессе ресурсам сети для обучающихся закрыт. В техникуме все компьютеры, находящиеся в кабинетах, имеют доступ в сеть Internet.</p>
+<p>Официальный сайт техникума имеет альтернативную версию для слабовидящих.</p>
+<p>Электронно-библиотечные системы, к которым техникум обеспечивает доступ обучающимся, приспособлены для использования инвалидами и лицами с ОВЗ (присутствует версия для слабовидящих). В них реализована возможность увеличения шрифтов, выбора более контрастной схемы, выделение области нахождения.</p>
+<p>Специальные условия с доступом к информационным системам и информационно-телекоммуникационным сетям, приспособленные для использования инвалидами и лицами с ограниченными возможностями здоровья отсутствуют.</p>
+<p>Средства электронного обучения с применениями дистанционных технологий <a href="https://kutts.lansdo.ru/" target="_blank" rel="noopener">Система дистанционного обучения Moodle</a> Об электронных образовательных ресурсах, к которым обеспечивается доступ инвалидов и лиц с ограниченными возможностями здоровьяДля эффективного и комфортного освоения учебных дисциплин для лиц с ОВЗ и инвалидностью созданы необходимые условия использования электронно-образовательных ресурсов. Федеральные образовательные ресурсы (официальные сайты ОИВ) <a href="https://edu.gov.ru/" target="_blank" rel="noopener">Министерство просвещения Российской Федерации</a> <a href="https://minobraz.egov66.ru/" target="_blank" rel="noopener">Министерство образования и молодежной политики Свердловской области</a> <a href="http://www.edu.ru/" target="_blank" rel="noopener">Федеральный портал «Российское образование»</a> <a href="http://window.edu.ru/" target="_blank" rel="noopener">Единое окно доступа к образовательным ресурсам</a> <a href="http://school-collection.edu.ru/" target="_blank" rel="noopener">Единая коллекция цифровых образовательных ресурсов</a> <a href="http://fcior.edu.ru/" target="_blank" rel="noopener">Федеральный центр информационно-образовательных ресурсов</a> <a href="https://resh.edu.ru/" target="_blank" rel="noopener">Информационно-образовательная среда «Российская электронная школа» https://resh.edu.ru/</a> <a href="http://window.edu.ru/resource/354/46354" target="_blank" rel="noopener">Федеральный правовой портал «Юридическая Россия»</a> <a href="https://worldskills.ru/media-czentr/novosti/karantin-c-polzoj-onlajn-kursyi-i-obuchayushhie-video-na-platforme-worldskills-russia.html/" target="_blank" rel="noopener">Агентство развитияпрофессий и навыков</a><a href="https://book.ru/cat/935/3" target="_blank" rel="noopener">Электронно-библиотечная система современной учебной литературы</a> <a href="https://id.prosv.ru/signin" target="_blank" rel="noopener">ЭФУ издательство «Просвещение»</a> Информационно-библиотечное обеспечение по образовательным программам обеспечивается в ЭБС «Юрайт» О наличии специальных технических средств обучения коллективного и индивидуального пользованияВо время проведения занятий в группах, где обучаются инвалиды, возможно применение звукоусиливающей аппаратуры, мультимедийных средств, оргтехники, слайд-проекторов и иных средств для повышения уровня восприятия учебной информации обучающимися с различными нарушениями.</p>
+<p>Для разъяснения отдельных вопросов изучаемой дисциплины преподавателями дополнительно проводятся групповые и индивидуальные консультации, в том числе с использованием сети Интернет.</p>
+<p>Имеются электронные УМК и учебники на электронных носителях. Форма проведения текущей и итоговой аттестации для студентов-инвалидов может быть установлена с учетом индивидуальных психофизических особенностей (устно, письменно на бумаге, письменно на компьютере, в форме тестирования и т.п.). При необходимости будет проводится подбор и разработка учебных материалов в печатных и электронных формах, адаптированных к ограничениям их здоровья.</p>
+<p>###</p>
+<h3><a href="https://urfu.ru/distant/" target="_blank" rel="noopener">Предоставили доступ УрФУ</a></h3>
+<ul>
+<li><a href="http://biblioclub.ru/index.php?page=book_blocks&amp;view=main_ub" target="_blank" rel="noopener">Университетская библиотека-онлайн</a>Логин: URFU-2020Пароль: W21YVB09</li>
+</ul>
+<h2>Дистанционное обучение</h2>
+<h3><a href="https://kutts.ru/onlajn-kurator/" target="_blank" rel="noopener">Онлайн куратор</a>[](https://kutts.ru/wp-content/uploads/2022/02/kutts_icon-curator.png)</h3>
+<h2><a href="https://vk.com/club200879823" target="_blank" rel="noopener">Заявка в библиотечный медиацентр</a></h2>
+<p>-</p>
+<p>- - - -</p>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__social">
+      <h2 class="footer__social-title">Мы в соцсетях</h2>
+      <div class="socials">
+        <a class="social social--vk" href="https://vk.com/club216971787" target="_blank" rel="noopener" aria-label="КУТТС во ВКонтакте">
+          <span class="social__mono" aria-hidden="true"><img src="../assets/kutts/social-vk-mono.png" alt=""></span>
+          <span>ВКонтакте</span>
+        </a>
+        <a class="social social--max" href="https://max.ru/id6665005602_gos" target="_blank" rel="noopener" aria-label="КУТТС в MAX">
+          <span class="social__mono" aria-hidden="true"><img src="../assets/kutts/social-max-mono.png" alt=""></span>
+          <span>MAX</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="https://kutts.ru/" aria-label="КУТТС — на главную">
+          <span class="brand__mark" aria-hidden="true"><img src="../assets/kutts/logo_refined.svg" alt=""></span>
+          <span class="brand__text">
+            <span class="brand__kicker">ГАПОУ СО</span>
+            <span class="brand__name">КУТТС</span>
+          </span>
+        </a>
+        <p class="footer__about">Каменск-Уральский техникум торговли и сервиса. Готовим профессионалов для торговли, общественного питания и сервиса.</p>
+        <div class="footer__contacts">
+          <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> 623426, г. Каменск-Уральский, ул. Октябрьская, 99</span>
+          <a href="tel:+73439396122"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (3439) 396-122</a>
+          <a href="mailto:kuttc@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> kuttc@mail.ru</a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Расписание и контакты">
+        <h3>Расписание и контакты</h3>
+        <ul>
+          <li><a href="../schedule.html">Расписание занятий</a></li>
+          <li><a href="https://kutts.ru/contacts/">Контакты</a></li>
+          <li><a href="../message.html">Написать нам</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Студентам и абитуриентам">
+        <h3>Студентам и абитуриентам</h3>
+        <ul>
+          <li><a href="../studentam.html">Студентам</a></li>
+          <li><a href="../abiturientam.html">Абитуриентам</a></li>
+          <li><a href="../roditelyam.html">Родителям</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Преподавателям">
+        <h3>Преподавателям</h3>
+        <ul>
+          <li><a href="../prepodavatelyam.html">Преподавателям</a></li>
+          <li><a href="../college/vacancy.html">Вакансии</a></li>
+          <li><a href="../college/index.html">Сведения об организации</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Каменск-Уральский техникум торговли и сервиса</p>
+      <ul>
+        <li><a href="#">Политика конфиденциальности</a></li>
+        <li><a href="https://kutts.ru/site-map/">Карта сайта</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__mark" aria-hidden="true">КУТТС</div>
+</footer>
+
+<div class="overlay overlay--drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Меню сайта">
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <span class="drawer__title">Меню</span>
+      <button class="icon-btn js-close" type="button" aria-label="Закрыть меню">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <a class="drawer__link" href="../abiturientam.html">Абитуриентам <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../studentam.html">Студентам <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../prepodavatelyam.html">Преподавателям <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../roditelyam.html">Родителям <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link is-active" href="../schedule.html">Расписание <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="../index.html#news">Новости <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/contacts/">Контакты <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/gosuslugi/">Госуслуги <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <a class="drawer__link" href="https://kutts.ru/tsentr-karery-gapou-so-kutts/">Центр карьеры <svg class="icon" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    <div class="drawer__all">
+      <p class="drawer__subtitle">Разделы сайта</p>
+      <a href="../college/index.html">Сведения об образовательной организации</a>
+      <a href="https://kutts.ru/nezavisimaya-otsenka-kachestva-obrazovaniya/">НОКО</a>
+      <a href="https://kutts.ru/professionalitet/">Профессионалитет 2024</a>
+      <a href="https://kutts.ru/sportivnyj-klub/">Спортивный клуб</a>
+      <a href="https://kutts.ru/obrashheniya-grazhdan/">Обращения граждан</a>
+      <a href="https://kutts.ru/protiv-korruptsii/">Противодействие коррупции</a>
+      <a href="https://kutts.ru/upk/">УПК</a>
+      <a href="https://bus.gov.ru/info-card/417718" target="_blank" rel="noopener">bus.gov.ru</a>
+      <a href="https://kutts.ru/federalnyj-proekt-sodejstvie-zanyatosti/">Федеральный проект «Содействие занятости»</a>
+      <a href="https://kutts.ru/bazovaya-professionalnaya-obrazovatelnaya-organizatsiya/">БПОО</a>
+    </div>
+    <div class="drawer__meta">
+      <a href="tel:+73439396122"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (3439) 396-122</a>
+      <a href="mailto:kuttc@mail.ru"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> kuttc@mail.ru</a>
+      <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> ул. Октябрьская, 99</span>
+    </div>
+  </div>
+</div>
+
+<script src="../js/main.js" defer></script>
+<script src="../js/top-button.js" defer></script>
+</body>
+</html>
